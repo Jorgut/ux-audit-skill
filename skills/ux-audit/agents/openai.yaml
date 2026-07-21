@@ -1,0 +1,4 @@
+interface:
+  display_name: "UX Audit"
+  short_description: "基于证据审查可用性、任务流程与 WCAG 2.2 无障碍"
+  default_prompt: "使用 $ux-audit 审查这个产品界面，并按证据、影响和严重度报告问题。"
