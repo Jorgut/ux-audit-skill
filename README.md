@@ -1,3 +1,8 @@
+[![skills.sh](https://img.shields.io/badge/skills.sh-Jorgut/ux--audit--skill-8A2BE2?style=flat-square)](https://skills.sh/Jorgut/ux-audit-skill)
+[![Install with npx](https://img.shields.io/badge/npx%20skills%20add-Jorgut%2Fux--audit--skill-000?style=flat-square)](https://github.com/Jorgut/ux-audit-skill)
+![License](https://img.shields.io/github/license/Jorgut/ux-audit-skill?style=flat-square)
+![Agent Skill](https://img.shields.io/badge/Agent%20Skill-UX%20Audit-FF6B35?style=flat-square)
+
 # UX Audit Skill
 
 基于证据审查数字产品的可用性、任务流程、移动体验和 WCAG 2.2 无障碍质量。
@@ -6,11 +11,17 @@
 
 ## Install
 
+### Quick install (recommended)
+
+```bash
+npx skills add Jorgut/ux-audit-skill
+```
+
+### Manual install
+
 ```bash
 cp -R skills/ux-audit ~/.agents/skills/
 ```
-
-也可以使用支持 Agent Skills 规范的安装器，选择 `skills/ux-audit`。
 
 ## Scope
 
