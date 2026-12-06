@@ -33,6 +33,10 @@ cp -R skills/ux-audit ~/.agents/skills/
 
 自动审查不能替代残障用户测试、辅助技术测试或正式合规认证。
 
+## 搭配 Design Roundtrip QA
+
+有指定设计参考时，用 [Design Roundtrip QA](https://github.com/Jorgut/design-roundtrip-qa) 验证版式与控件行为是否符合规格，再用 UX Audit 检查任务完成、无障碍和错误恢复。[TripMind 联合验收示例](https://github.com/Jorgut/design-roundtrip-qa/blob/main/examples/tripmind/joint-acceptance.md) 展示如何复用证据，并分别记录还原结论与用户影响。
+
 ## License
 
 MIT
